@@ -1,0 +1,40 @@
+header{
+    width: 100%;
+    height: 100px;
+    background-color: rgb(6, 51, 134);
+}
+
+h1 {
+  font-size: 4rem;
+  color: #04175a;
+  text-shadow: 
+    2px 2px 0 #030c2c,
+    4px 4px 0 #02081d,
+    6px 6px 0 #010514;
+}
+
+
+#text{
+    width: 300px;
+    height: 200px;
+    background: linear-gradient(to bottom, #18e4ff, #5a64c0);
+}
+
+.card-3d {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  /* sombra para profundidade */
+  box-shadow: 
+    0 8px 16px rgba(0,0,0,0.1),   /* sombra principal */
+    0 24px 48px rgba(0,0,0,0.1);  /* sombra mais distante */
+  /* transforma levemente para parecer flutuando */
+  transform: translateZ(10px);
+  transform-style: preserve-3d;
+}
+
+
+
+#div1{
+    background-color: rgb(6, 51, 134);
+}
